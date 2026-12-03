@@ -1,0 +1,58 @@
+import type { User } from '../types/user';
+
+export const MOCK_USERS: readonly User[] = [
+  {
+    id: 'usr-01',
+    fullName: 'Nguyễn Minh Anh',
+    email: 'minhanh@company.vn',
+    role: 'admin',
+    status: 'active',
+    monthlyRateVnd: 32_000_000,
+    joinedAt: '2024-03-15',
+  },
+  {
+    id: 'usr-02',
+    fullName: 'Trần Quốc Bảo',
+    email: 'quocbao@company.vn',
+    role: 'developer',
+    status: 'active',
+    monthlyRateVnd: 28_000_000,
+    joinedAt: '2024-06-01',
+  },
+  {
+    id: 'usr-03',
+    fullName: 'Lê Thảo Vy',
+    email: 'thaovy@company.vn',
+    role: 'designer',
+    status: 'pending',
+    monthlyRateVnd: 24_000_000,
+    joinedAt: '2025-01-10',
+  },
+  {
+    id: 'usr-04',
+    fullName: 'Phạm Đức Huy',
+    email: 'duchuy@company.vn',
+    role: 'developer',
+    status: 'inactive',
+    monthlyRateVnd: 26_000_000,
+    joinedAt: '2023-11-20',
+  },
+  {
+    id: 'usr-05',
+    fullName: 'Hoàng Gia Linh',
+    email: 'gialinh@company.vn',
+    role: 'designer',
+    status: 'active',
+    monthlyRateVnd: 25_500_000,
+    joinedAt: '2024-09-04',
+  },
+  {
+    id: 'usr-06',
+    fullName: 'Đỗ Khánh Nam',
+    email: 'khanhnam@company.vn',
+    role: 'developer',
+    status: 'active',
+    monthlyRateVnd: 30_000_000,
+    joinedAt: '2024-01-18',
+  },
+];

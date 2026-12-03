@@ -1,0 +1,20 @@
+interface EmptyStateProps {
+  title: string;
+  description: string;
+  actionLabel?: string;
+  onAction?: () => void;
+}
+
+export function EmptyState({ title, description, actionLabel, onAction }: EmptyStateProps) {
+  return (
+    <div className="empty-state" role="status">
+      <h2 className="empty-state__title">{title}</h2>
+      <p className="empty-state__description">{description}</p>
+      {actionLabel && onAction && (
+        <button type="button" className="btn-secondary" onClick={onAction}>
+          {actionLabel}
+        </button>
+      )}
+    </div>
+  );
+}
