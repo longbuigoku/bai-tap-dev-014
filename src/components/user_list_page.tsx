@@ -1,6 +1,6 @@
 import '../App.css'
 import { useState } from 'react'
-import { fmtMoney, fmtDate, get_init } from '../utils/format_Data_Old'
+import { formatCurrency, formatJoinDate, getInitials } from '../utils/formatters'
 
 // mock data
 const data: any[] = [
@@ -34,9 +34,9 @@ export function UserListPage() {
       <div>
         {list.map((u: any) => (
           <div key={u.id} className="user-card">
-            <div>{get_init(u.name)} - {u.name}</div>
+            <div>{getInitials(u.name)} - {u.name}</div>
             <div>{u.email}</div>
-            <div>{fmtMoney(u.rate)} | {fmtDate(u.joined)}</div>
+            <div>{formatCurrency(u.rate)} | {formatJoinDate(u.joined)}</div>
           </div>
         ))}
       </div>
